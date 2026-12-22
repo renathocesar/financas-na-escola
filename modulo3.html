@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Entenda o crédito | Finanças na Escola</title>
+    <!-- Arquivo CSS compartilhado por todas as páginas. -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Cabeçalho com o menu de navegação. -->
+    <header>
+        <div class="container cabecalho">
+            <a class="logo" href="index.html">Finanças <span>na Escola</span></a>
+            <nav aria-label="Menu principal"><a href="index.html">Início</a><a href="index.html#modulos">Módulos</a><a href="quiz.html">Quiz</a><a href="sobre.html">Sobre</a></nav>
+        </div>
+    </header>
+    <main>
+        <!-- Conteúdo educativo do módulo com exemplos e ilustrações. -->
+        <article class="container secao texto-tema">
+            <div class="linha">
+                <div>
+                    <p class="etiqueta">MÓDULO 03 DE 06</p>
+                    <h1>Entenda o crédito</h1>
+                    <p><strong>Comprar parcelado vale a pena?</strong></p>
+                </div><img src="imagens/credito.png" alt="Entenda o crédito">
+            </div>
+            <p>Imagine que você queira comprar um celular, mas ainda não tenha dinheiro suficiente. A loja oferece a possibilidade de dividir o pagamento em várias parcelas. Parece uma boa oportunidade, não é?</p>
+            <p>Antes de decidir, é importante entender como funciona o crédito e quais são seus custos.</p>
+            <section>
+                <h2>O que é crédito?</h2>
+                <p>O crédito permite utilizar recursos de terceiros para realizar uma compra hoje e pagar por ela posteriormente.</p>
+                <p>Alguns exemplos são o cartão de crédito, os empréstimos, os financiamentos e as compras a prazo.</p>
+                <p>O crédito pode ser útil quando utilizado com planejamento. Entretanto, o limite disponível no cartão não representa dinheiro extra: toda compra realizada gera um compromisso de pagamento.</p>
+            </section>
+            <section>
+                <h2>Entendendo os juros</h2>
+                <p>Os juros representam o custo de utilizar dinheiro emprestado ou a remuneração de quem empresta esse dinheiro.</p>
+                <p><strong>Juros simples:</strong> calculados sobre o valor inicial da dívida.</p>
+                <p><strong>Juros compostos:</strong> calculados sobre o valor acumulado, incluindo os juros anteriores. São conhecidos como juros sobre juros.</p>
+                <p>Ao contratar um empréstimo ou financiamento, também é importante observar o Custo Efetivo Total (CET), que considera juros, tarifas, impostos e outros encargos da operação.</p>
+            </section>
+            <section class="linha">
+                <div>
+                    <h2>Comprar à vista ou parcelado?</h2>
+                    <p>Imagine que um fone de ouvido custe R$ 300 à vista ou possa ser comprado em seis parcelas de R$ 55.</p>
+                    <p>Ao escolher o parcelamento, você pagará R$ 330, ou seja, R$ 30 a mais.</p>
+                    <p>Antes de comprar, compare o valor total das opções e verifique se as parcelas cabem no seu orçamento, sem comprometer outras despesas.</p>
+                </div><img src="imagens/pagamento.png" alt="Comprar à vista ou parcelado?">
+            </section>
+            <section class="linha">
+                <div>
+                    <h2>Cuidado com o endividamento</h2>
+                    <p>Acumular parcelas e gastar mais do que se recebe pode dificultar o pagamento das contas.</p>
+                    <ul>
+                        <li>Controle suas compras parceladas.</li>
+                        <li>Pague integralmente a fatura do cartão até o vencimento.</li>
+                        <li>Evite assumir compromissos acima da sua capacidade de pagamento.</li>
+                        <li>Caso tenha dificuldades, organize suas dívidas e procure negociar melhores condições.</li>
+                    </ul>
+                </div><img src="imagens/dividas.png" alt="Cuidado com o endividamento">
+            </section>
+            <section>
+                <h2>Ponha em prática</h2>
+                <!-- Simulador para comparar compras à vista e parceladas. -->
+                <form class="simulador" id="compra">
+                    <h2>À vista ou parcelado?</h2>
+                    <div class="campos"><label>Preço à vista (R$)<input type="number" min="0.01" step=".01" value="300" max="1000000000" required></label><label>Número de parcelas<input type="number" min="1" step="1" value="6" max="1000000000" required></label><label>Valor da parcela (R$)<input type="number" min="0.01" step=".01" value="55" max="1000000000" required></label></div><output aria-live="polite"></output><button class="botao" type="reset">Restaurar exemplo</button>
+                    <p class="observacao">Comparação dos valores totais, sem calcular CET ou taxa de juros.</p>
+                </form>
+            </section>
+            <section>
+                <h2>O que aprendemos?</h2>
+                <ul>
+                    <li>Compreender como funciona o crédito.</li>
+                    <li>Diferenciar juros simples e compostos.</li>
+                    <li>Comparar os custos de uma compra.</li>
+                    <li>Utilizar o crédito de maneira responsável.</li>
+                </ul>
+            </section>
+            <p class="observacao">Referência: Banco Central do Brasil. Caderno de Educação Financeira, 2ª edição, 2026 — Módulo 3, páginas 31 a 46.</p>
+            <!-- Links para continuar os estudos ou voltar ao conteúdo anterior. -->
+            <div class="navegacao-tema"><a href="modulo2.html">← Módulo anterior</a><a href="modulo4.html">Próximo módulo →</a></div>
+        </article>
+    </main>
+    <!-- Rodapé do portal. -->
+    <footer>
+        <div class="container">Finanças na Escola · Projeto acadêmico · 2026</div>
+    </footer>
+    <!-- Carrega o JavaScript responsável pelos cálculos. -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

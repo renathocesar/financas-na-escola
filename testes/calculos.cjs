@@ -1,0 +1,13 @@
+const assert = require('node:assert/strict');
+const {orcamento, compra, meta} = require('../js/script.js');
+assert.deepEqual(orcamento(800,[150,120,100,50,80]),{despesas:500,saldo:300});
+assert.equal(orcamento(100,[200]).saldo,-100);
+assert.equal(orcamento(100,[100]).saldo,0);
+assert.deepEqual(compra(300,6,55),{total:330,diferenca:30,percentual:10});
+assert.equal(compra(300,3,100).diferenca,0);
+assert.equal(compra(300,2,100).diferenca,-100);
+assert.equal(meta(1800,300,150).meses,10);
+assert.equal(meta(100,0,30).meses,4);
+assert.equal(meta(100,120,0).meses,0);
+assert.equal(meta(100,0,0).meses,null);
+console.log('10 verificações aprovadas');

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quiz | Finanças na Escola</title>
+    <!-- Arquivo CSS compartilhado por todas as páginas. -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Cabeçalho com o menu de navegação. -->
+    <header>
+        <div class="container cabecalho">
+            <a class="logo" href="index.html">Finanças <span>na Escola</span></a>
+            <nav aria-label="Menu principal"><a href="index.html">Início</a><a href="index.html#modulos">Módulos</a><a href="quiz.html">Quiz</a><a href="sobre.html">Sobre</a></nav>
+        </div>
+    </header>
+    <main>
+        <section class="container secao texto-tema">
+            <div class="linha">
+                <div>
+                    <p class="etiqueta">AVALIAÇÃO DE CONHECIMENTO</p>
+                    <h1>Teste seus conhecimentos</h1>
+                    <p>Responda às 12 perguntas. Ao finalizar, confira sua pontuação e as explicações.</p>
+                </div><img src="imagens/quiz.png" alt="Lista de perguntas">
+            </div>
+            <!-- Quiz de 12 questões. O atributo data-correta guarda o gabarito de cada questão; a explicação começa oculta. -->
+            <form id="quiz">
+                <fieldset class="painel-quiz pergunta" data-correta="1">
+                    <legend><strong>1. Qual atitude ajuda a transformar um sonho em um projeto?</strong></legend><label class="opcao"><input type="radio" name="q1" value="0"> Esperar que aconteça naturalmente.</label><label class="opcao"><input type="radio" name="q1" value="1"> Definir metas, valores e prazos.</label><label class="opcao"><input type="radio" name="q1" value="2"> Comprar tudo imediatamente.</label><label class="opcao"><input type="radio" name="q1" value="3"> Evitar qualquer gasto.</label>
+                    <p class="resposta" hidden><strong>Explicação:</strong> Definir metas, valores e prazos ajuda a organizar um objetivo.</p>
+                </fieldset>
+                <fieldset class="painel-quiz pergunta" data-correta="2">
+                    <legend><strong>2. Você possui R$ 100 e compra um jogo em vez de guardar para um curso. Qual é o custo de oportunidade?</strong></legend><label class="opcao"><input type="radio" name="q2" value="0"> O preço original do jogo.</label><label class="opcao"><input type="radio" name="q2" value="1"> Os juros do cartão.</label><label class="opcao"><input type="radio" name="q2" value="2"> O benefício de guardar para o curso, se essa era a melhor alternativa.</label><label class="opcao"><input type="radio" name="q2" value="3"> O desconto recebido.</label>
+                    <p class="resposta" hidden><strong>Explicação:</strong> É o benefício da melhor alternativa abandonada.</p>
+                </fieldset>
+                <fieldset class="painel-quiz pergunta" data-correta="1">
+                    <legend><strong>3. Uma pessoa recebe R$ 800 e gasta R$ 650. Qual é a situação?</strong></legend><label class="opcao"><input type="radio" name="q3" value="0"> Deficitário, saldo de R$ 150.</label><label class="opcao"><input type="radio" name="q3" value="1"> Superavitário, saldo de R$ 150.</label><label class="opcao"><input type="radio" name="q3" value="2"> Equilibrado.</label><label class="opcao"><input type="radio" name="q3" value="3"> Superavitário, saldo de R$ 650.</label>
+                    <p class="resposta" hidden><strong>Explicação:</strong> 800 menos 650 resulta em R$ 150 positivos.</p>
+                </fieldset>
+                <fieldset class="painel-quiz pergunta" data-correta="2">
+                    <legend><strong>4. Qual atitude contribui para a organização financeira?</strong></legend><label class="opcao"><input type="radio" name="q4" value="0"> Anotar somente gastos maiores.</label><label class="opcao"><input type="radio" name="q4" value="1"> Gastar antes de planejar.</label><label class="opcao"><input type="radio" name="q4" value="2"> Registrar receitas e despesas e avaliar os gastos.</label><label class="opcao"><input type="radio" name="q4" value="3"> Controlar apenas receitas.</label>
+                    <p class="resposta" hidden><strong>Explicação:</strong> Registrar e avaliar ajuda a melhorar o planejamento.</p>
+                </fieldset>
+                <fieldset class="painel-quiz pergunta" data-correta="1">
+                    <legend><strong>5. Um produto custa R$ 500 à vista ou 10 parcelas de R$ 55. Quanto custa a mais parcelado?</strong></legend><label class="opcao"><input type="radio" name="q5" value="0"> R$ 5.</label><label class="opcao"><input type="radio" name="q5" value="1"> R$ 50.</label><label class="opcao"><input type="radio" name="q5" value="2"> R$ 55.</label><label class="opcao"><input type="radio" name="q5" value="3"> R$ 100.</label>
+                    <p class="resposta" hidden><strong>Explicação:</strong> 10 × 55 = 550; a diferença é R$ 50.</p>
+                </fieldset>
+                <fieldset class="painel-quiz pergunta" data-correta="3">
+                    <legend><strong>6. Qual atitude demonstra uso responsável do cartão?</strong></legend><label class="opcao"><input type="radio" name="q6" value="0"> Considerar o limite renda extra.</label><label class="opcao"><input type="radio" name="q6" value="1"> Ignorar parcelas anteriores.</label><label class="opcao"><input type="radio" name="q6" value="2"> Pagar sempre o mínimo.</label><label class="opcao"><input type="radio" name="q6" value="3"> Planejar compras e pagar a fatura integralmente no vencimento.</label>
+                    <p class="resposta" hidden><strong>Explicação:</strong> Planejar e pagar integralmente ajuda a evitar juros e dívidas.</p>
+                </fieldset>
+                <fieldset class="painel-quiz pergunta" data-correta="2">
+                    <legend><strong>7. Uma promoção de 50% termina em poucos minutos. O que fazer?</strong></legend><label class="opcao"><input type="radio" name="q7" value="0"> Comprar imediatamente.</label><label class="opcao"><input type="radio" name="q7" value="1"> Comprar duas unidades.</label><label class="opcao"><input type="radio" name="q7" value="2"> Avaliar a necessidade e pesquisar preços.</label><label class="opcao"><input type="radio" name="q7" value="3"> Parcelar independentemente do orçamento.</label>
+                    <p class="resposta" hidden><strong>Explicação:</strong> Pesquisar e avaliar evita compras por impulso.</p>
+                </fieldset>
+                <fieldset class="painel-quiz pergunta" data-correta="0">
+                    <legend><strong>8. Qual é um exemplo de consumo consciente?</strong></legend><label class="opcao"><input type="radio" name="q8" value="0"> Reparar um produto que ainda pode ser utilizado.</label><label class="opcao"><input type="radio" name="q8" value="1"> Trocar de celular a cada lançamento.</label><label class="opcao"><input type="radio" name="q8" value="2"> Comprar apenas por estar em promoção.</label><label class="opcao"><input type="radio" name="q8" value="3"> Descartar objetos em boas condições.</label>
+                    <p class="resposta" hidden><strong>Explicação:</strong> Reparar prolonga a vida útil e reduz desperdícios.</p>
+                </fieldset>
+                <fieldset class="painel-quiz pergunta" data-correta="2">
+                    <legend><strong>9. Uma meta de R$ 600, guardando R$ 100 por mês desde zero, leva quanto tempo, sem mudança de preço?</strong></legend><label class="opcao"><input type="radio" name="q9" value="0"> 3 meses.</label><label class="opcao"><input type="radio" name="q9" value="1"> 4 meses.</label><label class="opcao"><input type="radio" name="q9" value="2"> 6 meses.</label><label class="opcao"><input type="radio" name="q9" value="3"> 10 meses.</label>
+                    <p class="resposta" hidden><strong>Explicação:</strong> 600 dividido por 100 resulta em seis meses.</p>
+                </fieldset>
+                <fieldset class="painel-quiz pergunta" data-correta="0">
+                    <legend><strong>10. Qual é a diferença entre poupar e investir?</strong></legend><label class="opcao"><input type="radio" name="q10" value="0"> Poupar é guardar; investir é aplicar com expectativa de rendimento.</label><label class="opcao"><input type="radio" name="q10" value="1"> Ambos significam apostar.</label><label class="opcao"><input type="radio" name="q10" value="2"> Todo investimento garante lucro.</label><label class="opcao"><input type="radio" name="q10" value="3"> Investir é gastar tudo.</label>
+                    <p class="resposta" hidden><strong>Explicação:</strong> Investimentos buscam rendimento e envolvem riscos.</p>
+                </fieldset>
+                <fieldset class="painel-quiz pergunta" data-correta="1">
+                    <legend><strong>11. Qual é a finalidade da reserva de emergência?</strong></legend><label class="opcao"><input type="radio" name="q11" value="0"> Comprar em promoção.</label><label class="opcao"><input type="radio" name="q11" value="1"> Cobrir despesas inesperadas e situações de necessidade.</label><label class="opcao"><input type="radio" name="q11" value="2"> Realizar apostas.</label><label class="opcao"><input type="radio" name="q11" value="3"> Pagar compras por impulso.</label>
+                    <p class="resposta" hidden><strong>Explicação:</strong> A reserva ajuda a enfrentar imprevistos.</p>
+                </fieldset>
+                <fieldset class="painel-quiz pergunta" data-correta="2">
+                    <legend><strong>12. Um amigo pede Pix urgente por número desconhecido. O que fazer?</strong></legend><label class="opcao"><input type="radio" name="q12" value="0"> Transferir imediatamente.</label><label class="opcao"><input type="radio" name="q12" value="1"> Pedir a senha bancária.</label><label class="opcao"><input type="radio" name="q12" value="2"> Confirmar a identidade por um contato conhecido.</label><label class="opcao"><input type="radio" name="q12" value="3"> Transferir porque há foto do amigo.</label>
+                    <p class="resposta" hidden><strong>Explicação:</strong> Confirme por um canal confiável antes de transferir.</p>
+                </fieldset><button type="submit" class="botao">Conferir respostas</button> <button type="reset" class="botao">Refazer quiz</button><output aria-live="polite"></output>
+            </form>
+
+            <!-- Pesquisa voluntária: o Google Forms só é carregado após a conclusão do quiz. -->
+            <div id="avaliacao" hidden>
+                <h2>Avalie o portal</h2>
+                <p>Agora que você terminou o quiz, conte como foi sua experiência com o Finanças na Escola. Sua participação é voluntária e ajuda a avaliar o projeto acadêmico.</p>
+                <iframe id="formulario-avaliacao" title="Pesquisa de avaliação do portal Finanças na Escola" data-src="https://docs.google.com/forms/d/e/1FAIpQLSeFLaiesdfjgKTDVEwUDyirsaLgvEOwbSSKpETxpu_8KbWJRw/viewform?embedded=true" width="640" height="4183">
+                </iframe>
+            </div>
+        </section>
+    </main>
+    <!-- Rodapé do portal. -->
+    <footer>
+        <div class="container">Finanças na Escola · Projeto acadêmico · 2026</div>
+    </footer>
+    <!-- Carrega a lógica de correção e exibição do resultado. -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
